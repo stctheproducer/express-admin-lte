@@ -18,9 +18,10 @@
       "node"
     ],
     // Other Outputs
-    "sourceMap": true,
+    "sourceMap": false,
+    "removeComments": true,
     "declaration": true,
-    "declarationMap": true,
+    "declarationMap": false,
     "esModuleInterop": true,
     // Stricter Typechecking Options
     "noUncheckedIndexedAccess": true,

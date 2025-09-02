@@ -1,0 +1,55 @@
+@layout.app({ title: 'Create User' })
+
+    <div class="card card-primary">
+        <div class="card-header">
+            <h3 class="card-title">
+                Create New User
+            </h3>
+        </div>
+        <!-- /.card-header -->
+        <!-- form start -->
+        <form action="/users" method="POST">
+            <div class="card-body">
+                @component('components/form_input', {
+                id: 'firstName',
+                label: 'First Name',
+                placeholder: 'Enter first name',
+                value: old.firstName,
+                hasError: errors.firstName,
+                errorMessage: errors.firstName && errors.firstName[0],
+                isRequired: true
+                })
+                @endcomponent
+                
+                @component('components/form_input', {
+                id: 'lastName',
+                label: 'Last Name',
+                placeholder: 'Enter last name',
+                value: old.lastName,
+                hasError: errors.lastName,
+                errorMessage: errors.lastName && errors.lastName[0],
+                isRequired: true
+                })
+                @endcomponent
+                
+                @component('components/form_input', {
+                id: 'email',
+                label: 'Email address',
+                type: 'email',
+                placeholder: 'Enter email',
+                value: old.email,
+                hasError: errors.email,
+                errorMessage: errors.email && errors.email[0],
+                isRequired: true
+                })
+                @endcomponent
+            </div>
+            <!-- /.card-body -->
+
+            <div class="card-footer">
+                <button type="submit" class="btn btn-primary">Submit</button>
+                <a href="/users" class="btn btn-secondary float-right">Cancel</a>
+            </div>
+        </form>
+    </div>
+@end

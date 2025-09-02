@@ -1,0 +1,15 @@
+<div class="form-group">
+    <label for="{{ id }}">{{ label }}</label>
+    <input
+        type="{{ type ?? 'text' }}"
+        class="form-control {{ hasError ? 'is-invalid' : '' }}"
+        id="{{ id }}"
+        name="{{ name ?? id }}"
+        placeholder="{{ placeholder ?? '' }}"
+        value="{{ value ?? '' }}"
+        {{ isRequired ? 'required' : '' }}
+    />
+    @if(hasError)
+        <span class="invalid-feedback">{{ errorMessage }}</span>
+    @endif
+</div>

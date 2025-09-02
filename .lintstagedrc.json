@@ -1,0 +1,6 @@
+{
+  "src/**/*.{js,ts,json,edge,html}": [
+    "prettier --write",
+    "eslint --fix"
+  ]
+}
